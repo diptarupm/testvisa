@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #FAF8F4;
+  color: #161B1F;
+}
+
+@layer components {
+  .input {
+    @apply w-full rounded-md border border-line bg-white px-4 py-2.5 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-stamp;
+  }
+}
